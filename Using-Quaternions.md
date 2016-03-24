@@ -103,7 +103,7 @@
 
 ##Inverse
 
-//Create an axis vector
+    //Create an axis vector
     R4DEngine::R4DVector3n axis(1,0,0);
     
     //create a quaternion
