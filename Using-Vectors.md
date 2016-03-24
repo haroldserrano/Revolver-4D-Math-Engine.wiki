@@ -1,6 +1,7 @@
 ##Creating vectors
 
-`R4DEngine::R4DVector3n vector(2,3,1);`
+    //Create a Vector
+    R4DEngine::R4DVector3n vector(2,3,1);
 
 ##Adding vectors
 
